@@ -55,9 +55,7 @@ A modern, feature-rich URL shortener built with Django and Python. Create custom
    ```
 
 6. **Access the application**
-   - Home: http://127.0.0.1:8000/
-   - Dashboard: http://127.0.0.1:8000/dashboard/
-   - Admin: http://127.0.0.1:8000/admin/
+   You can add this to your local and run it. 
 
 ## Usage
 
