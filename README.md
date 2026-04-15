@@ -55,8 +55,9 @@ A modern, feature-rich URL shortener built with Django and Python. Create custom
    ```
 
 6. **Access the application**
+   ```
    You can add this to your local and run it. 
-
+   ```
 ## Usage
 
 ### Creating a Short URL
